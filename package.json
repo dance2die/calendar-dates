@@ -6,6 +6,9 @@
   "main": "dist/calendardates.cjs.js",
   "module ": "dist/calendardates.esm.js",
   "description": "Get calendar dates for a given month - Mostly for creating a custom calendar control",
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "rollup -c",
     "bundlesize": "bundlesize",
