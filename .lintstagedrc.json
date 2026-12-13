@@ -1,4 +1,3 @@
 {
-    "*.{css,less,scss,html,json,jsx,js}": ["prettier — write"],
-    "*.{jsx, js}": ["eslint — max-warnings 0"]
+  "*.{ts,mts,cts,js,json,md}": ["prettier --write"]
 }
