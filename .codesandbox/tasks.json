@@ -14,9 +14,9 @@
       "command": "npm run build",
       "runAtStart": false
     },
-    "bundlesize": {
-      "name": "bundlesize",
-      "command": "npm run bundlesize",
+    "typecheck": {
+      "name": "typecheck",
+      "command": "npm run typecheck",
       "runAtStart": false
     },
     "test": {
